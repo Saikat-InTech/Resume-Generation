@@ -8,3 +8,77 @@ body {
   font-family: Arial, sans-serif;
   background: #1c1c1c;
 }
+
+.auth-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem 1rem;
+  background: radial-gradient(#383835 1px, transparent 1px) 0 0 / 18px 18px;
+  color: #23241f;
+
+  form {
+    display: grid;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 27rem;
+    padding: clamp(1.5rem, 6vw, 3rem);
+    border-radius: 1rem;
+    background: #faf8f2;
+    box-shadow: 0 1rem 3rem #0004;
+  }
+
+  h1 {
+    margin-bottom: 0.5rem;
+    font-size: clamp(2.25rem, 6vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  input, button {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    font: inherit;
+    color: inherit;
+
+    &:focus-visible {
+      outline: 3px solid #2759a1;
+      outline-offset: 3px;
+    }
+  }
+
+  input {
+    border: 1px solid #85867b;
+    background: #fff;
+
+    &::placeholder {
+      color: #65665e;
+    }
+  }
+
+  button {
+    margin-top: 0.5rem;
+    border: 1px solid #aa6534;
+    background: #ffab70;
+    font-weight: 700;
+    cursor: pointer;
+
+    &:hover {
+      background: #ff9a52;
+    }
+
+    &:active {
+      background: #f18a43;
+    }
+  }
+}

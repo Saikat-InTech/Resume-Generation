@@ -1,10 +1,10 @@
 
 function login() {
   return (
-    <main>
-      <h1>LOG IN</h1>
-
+    <main className="auth-page">
       <form>
+        <h1>Log in</h1>
+
         <div className="container-input">
           <label htmlFor="email">Email</label>
           <input

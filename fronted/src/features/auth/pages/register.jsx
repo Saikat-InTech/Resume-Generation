@@ -1,9 +1,9 @@
 function Register() {
   return (
-    <main>
-      <h1>Register</h1>
-
+    <main className="auth-page">
       <form>
+        <h1>Register</h1>
+
         <div className="username-input">
           <label htmlFor="username">Username</label>
           <input type="text" id="username" placeholder="Enter username" />
