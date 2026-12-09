@@ -1,5 +1,4 @@
-const mongoose = require("mongoose");
-
+import mongoose from "mongoose";
 const technicalQuestionSchema = new mongoose.Schema(
   {
     question: {
@@ -99,10 +98,10 @@ const interviewReportSchema = new mongoose.Schema(
       type: mongoose.Schema.Types.ObjectId,
       ref: "users",
     },
-    title: {
-      type: String,
-      required: [true, "Job title is required"],
-    },
+    // title: {
+    //   type: String,
+    //   required: [true, "Job title is required"],
+    // },
   },
   {
     timestamps: true,
@@ -114,4 +113,4 @@ const interviewReportModel = mongoose.model(
   interviewReportSchema,
 );
 
-module.exports = interviewReportModel;
+export default interviewReportModel;
