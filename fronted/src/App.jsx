@@ -1,11 +1,12 @@
 import { RouterProvider } from "react-router";
 import { router } from "./app.route";
+import { AuthProvider } from "../src/features/auth/auth.context.jsx";
 
 function App() {
   return (
-    <div>
+    <AuthProvider>
       <RouterProvider router={router} />
-    </div>
+    </AuthProvider>
   );
 }
 
